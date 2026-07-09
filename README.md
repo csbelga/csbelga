@@ -1,25 +1,33 @@
-# Christian Belga
+Christian Belga
 
-Growth Marketing senior, dez anos. Construo sistemas autônomos de aquisição em verticais high-ticket. Nove verticais na carreira, do private banking suíço, bancos de investimento e fintech ao B2B industrial, passando por saúde e estética premium, educação privada, imobiliário de alto padrão, SaaS e marcas digitais multi-conta. 
+Growth e Performance | Head/Lead | Engenharia (IME) + MBA Finanças (COPPEAD) + 11 anos de mídia paga e growth
 
-Clínica de estética high-ticket no Rio, um milhão e novecentos mil em quatro meses. B2B industrial de proteção anticorrosiva com ticket acima de um milhão, de um cliente por trimestre para um por semana. V4 Company, custo de aquisição menos trinta e cinco por cento, conversão de lead qualificado para oportunidade mais quarenta por cento. Agência pessoal operando orçamentos de sessenta mil reais por dia, custo por lead de quarenta e sete reais para quatro reais.
+Construo máquinas de aquisição para negócios high-ticket e opero um sistema proprietário de IA que executa growth de ponta a ponta: diagnóstico, arquitetura de funil, conteúdo, copy, tracking e preparação de decisão de investimento.
 
-Hoje opero um agente autônomo de inteligência artificial em produção, rodando vinte e quatro horas em servidor dedicado, que faz auditoria de mídia paga, lead scoring preditivo, auditoria de tracking em GA4 e GTM, e auditoria de SEO no formato que está virando padrão para 2026, que é a otimização para resposta de mecanismo de IA.
+A tese
 
-## Stack
+Growth é decisão financeira. CAC, LTV, payback e margem por canal mandam; clique e impressão são meio. Essa lente vem de Engenharia (IME), MBA em Finanças (COPPEAD) e dois anos como analista financeiro em Genebra, aplicados a 11 anos de mídia paga e growth em nove verticais: private banking suíço, bancos de investimento, fintech, B2B industrial, saúde e estética premium, educação privada, imobiliário de alto padrão, SaaS e marcas digitais.
 
-Python, Claude, GPT, Gemini, n8n, GA4, Google Tag Manager, BigQuery, Meta Ads, Google Ads, Looker Studio, Power BI, HubSpot, RD Station, ActiveCampaign, ManyChat, scikit-learn.
+Resultados selecionados
 
-## Onde estou
+Clínica de estética high-ticket (SP): R$ 1,9M em contratos em 4 meses, com reconstrução de tracking, reposicionamento de copy e alavanca de financiamento. Case completo: growth-case-aesthetic-clinic
 
-Rio de Janeiro, atendendo cliente em São Paulo de forma híbrida desde 2025. Cidadania Brasil e Portugal. Disponibilidade imediata para conversas de Head, Lead, Manager e Sênior em Growth, Performance, AI Engineering aplicado a marketing.
+B2B industrial (anticorrosivos, ticket acima de R$ 1M): de um cliente novo por trimestre para um por semana.
 
-## Contato
+V4 Company: CAC 35% menor e conversão de lead qualificado 40% maior em operação multi-conta.
 
-LinkedIn em https://www.linkedin.com/in/christian-belga-a1146a75
+Operação própria gerenciando até R$ 60 mil/dia em mídia paga.
 
-Email csbelga em gmail.
+IA em produção, não em slide
 
-## Sobre os repositórios deste perfil
+Opero um sistema proprietário construído sobre Claude (Anthropic): capacidades de growth versionadas, gates de qualidade binários, execução e auditoria independentes, e validação contra clientes reais antes de qualquer capacidade ser considerada estável. Autonomia calibrada por reversibilidade: o sistema pesquisa e constrói sozinho no que é reversível e para em aprovação humana no que é irreversível (verba, publicação). Arquitetura conceitual: ai-growth-architecture
 
-O que está aqui é amostra do que opero em produção, anonimizado quando envolve cliente. Cada repositório carrega um problema real de growth, a abordagem técnica que apliquei e o resultado que entreguei. Quem quiser conferir, começa pelo case da clínica de estética e pela arquitetura do agente autônomo de growth.
+Stack
+
+Meta Ads, Google Ads, TikTok, LinkedIn · GA4, GTM, Pixel e CAPI server-side · HubSpot, RD Station, ActiveCampaign · Claude Code, MCP, agentic workflows · Python, Apps Script · Looker Studio, Power BI
+
+Disponibilidade
+
+Head, Lead ou Gerente de Growth/Performance. Rio de Janeiro, híbrido SP, remoto BR. Cidadania Brasil e Portugal.
+
+Contato: csbelga@gmail.com · LinkedIn
